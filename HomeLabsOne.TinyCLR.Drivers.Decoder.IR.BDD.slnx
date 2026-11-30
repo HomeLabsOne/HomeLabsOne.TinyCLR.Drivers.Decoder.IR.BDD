@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="App/HomeLabsOne.TinyCLR.Drivers.Decoder.IR.BDD.App.csproj" Id="e65ce240-c284-4d34-b83a-b1ca2bedf2b0">
+    <Deploy />
+  </Project>
+  <Project Path="HomeLabsOne.TinyCLR.Drivers.Decoder.IR.BDD.csproj" Id="4e143b55-5b02-4bf9-a7f4-42943983e2ad" />
+</Solution>
